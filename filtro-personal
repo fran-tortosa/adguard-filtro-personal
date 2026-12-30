@@ -1,7 +1,7 @@
 !
 ! Titulo: Adguard Filtro Personal
 ! Descripción: Una pequeña lista personal.
-! Versión: 1.0.0.0
+! Versión: 1.0.0.1
 !
 ! Filtros de DNS obtenidos de: https://superadblocktest.com/
 ! 
@@ -20,4 +20,10 @@
 ||ir-na.amazon-adsystem.com^
 ||rcm-na.amazon-adsystem.com^
 ||ws-na.amazon-adsystem.com^
+!
+! BING/MICROSOFT:
+||bat.bing.com^
+||bingads.microsoft.com^
+||ads.microsoft.com^
+||c.bing.com^
 !
