@@ -1,7 +1,7 @@
 !
 ! Titulo: Adguard Filtro Personal
 ! Descripción: Una pequeña lista personal.
-! Versión: 1.0.0.3
+! Versión: 1.0.0.4
 !
 ! Filtros de DNS obtenidos de: https://superadblocktest.com/
 ! 
@@ -38,4 +38,9 @@
 ||propellerads.com^
 ||propellerclick.com^
 ||onclickads.net^
+!
+! YOUTUBE:
+||s.youtube.com^
+||redirector.googlevideo.com^
+||ads.youtube.com^
 !
