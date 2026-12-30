@@ -1,0 +1,23 @@
+!
+! Titulo: Adguard Filtro Personal
+! Descripción: Una pequeña lista personal.
+! Versión: 1.0.0.0
+!
+! Filtros de DNS obtenidos de: https://superadblocktest.com/
+! 
+!CATEGORIA: ANUNCIOS
+!
+! AMAZON:
+||adtago.s3.amazonaws.com^
+||analyticsengine.s3.amazonaws.com^
+||advice-ads.s3.amazonaws.com^
+||advertising-api-eu.amazon.com^
+||amazon-adsystem.com^
+||aax.amazon-adsystem.com^
+||aan.amazon.com^
+||c.amazon-adsystem.com^
+||fls-na.amazon.com^
+||ir-na.amazon-adsystem.com^
+||rcm-na.amazon-adsystem.com^
+||ws-na.amazon-adsystem.com^
+!
